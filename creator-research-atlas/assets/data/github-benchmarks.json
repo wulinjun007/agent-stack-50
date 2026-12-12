@@ -1,0 +1,572 @@
+{
+  "retrieved_at_client_date": "2026-12-13 Asia/Shanghai",
+  "retrieved_at_utc": "2026-12-12T20:23Z (approx; GitHub API snapshots were fetched in this session)",
+  "ranking_method": "GitHub repository Search, sort=stars, order=desc, per_page=20; stars are a popularity signal, not quality, safety, fit, or maintenance proof.",
+  "queries": [
+    {
+      "query": "social media research in:name,description archived:false fork:false",
+      "total_count": 2033,
+      "sort": "stars desc",
+      "filters": "repository search in name,description; archived:false; fork:false; public repositories visible to GitHub Search",
+      "results": [
+        {
+          "rank": 1,
+          "repo": "ScrapeCreators/social-media-research-skills",
+          "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+          "stars": 9372,
+          "license": "MIT",
+          "pushed_at": "2026-12-11T22:12:35Z",
+          "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor,…"
+        },
+        {
+          "rank": 2,
+          "repo": "yanhua1010/self-media-content-workflow",
+          "url": "https://github.com/yanhua1010/self-media-content-workflow",
+          "stars": 773,
+          "license": "MIT",
+          "pushed_at": "2026-11-09T10:54:15Z",
+          "description": "Modular, tool-agnostic agent skills for social media content: briefs, trend research, platform-native copy for Xiaohongshu, WeChat, X and YouTube, short video, publishing, and analytics."
+        },
+        {
+          "rank": 3,
+          "repo": "bradautomates/head-of-content",
+          "url": "https://github.com/bradautomates/head-of-content",
+          "stars": 347,
+          "license": "MIT",
+          "pushed_at": "2026-01-23T04:22:54Z",
+          "description": "Social media content research and marketing skills for Claude Code and Cowork"
+        },
+        {
+          "rank": 4,
+          "repo": "socai-io/jev-social",
+          "url": "https://github.com/socai-io/jev-social",
+          "stars": 246,
+          "license": "MIT",
+          "pushed_at": "2026-12-01T20:38:55Z",
+          "description": "Open-source, local-first social media research agent for Instagram, TikTok, and LinkedIn. Jev routes read-only steps; socai CLI captures cited browser evidence."
+        },
+        {
+          "rank": 5,
+          "repo": "WomenDefiningAI/claudecode-writer",
+          "url": "https://github.com/WomenDefiningAI/claudecode-writer",
+          "stars": 227,
+          "license": "MIT",
+          "pushed_at": "2026-11-07T14:54:13Z",
+          "description": "A Claude Code workspace that transforms ideas into multi-format content: research → long-form articles → platform-specific versions (LinkedIn, newsletter, social media, podcast Q&A)"
+        },
+        {
+          "rank": 6,
+          "repo": "clankwright/spam-bot-3000",
+          "url": "https://github.com/clankwright/spam-bot-3000",
+          "stars": 148,
+          "license": null,
+          "pushed_at": "2019-04-18T19:14:32Z",
+          "description": "Social media research and promotion, semi-autonomous CLI bot"
+        },
+        {
+          "rank": 7,
+          "repo": "hyperfx-ai/marketing-skills",
+          "url": "https://github.com/hyperfx-ai/marketing-skills",
+          "stars": 141,
+          "license": "MIT",
+          "pushed_at": "2026-12-12T18:28:32Z",
+          "description": "Marketing skills for AI agents — paid ads, social media, SEO, competitor research, creative generation, email, analytics, and more. Powered by Hyper MCP."
+        },
+        {
+          "rank": 8,
+          "repo": "yogsec/OSINT-Tools",
+          "url": "https://github.com/yogsec/OSINT-Tools",
+          "stars": 117,
+          "license": null,
+          "pushed_at": "2026-11-17T04:57:20Z",
+          "description": "OSINT Tools: A curated collection of  Open Source Intelligence tools, OSINT frameworks, and resources for cybersecurity research, ethical hacking, and digital investigations. Discover username lookup, people search, email OSINT, phone numb…"
+        },
+        {
+          "rank": 9,
+          "repo": "ScrapeAtlas/social-media-agent-skills",
+          "url": "https://github.com/ScrapeAtlas/social-media-agent-skills",
+          "stars": 102,
+          "license": "MIT",
+          "pushed_at": "2026-12-05T09:15:57Z",
+          "description": "Social media research skills for AI agents: outlier posts, comment mining, transcripts, ad library teardowns, influencer prospecting and social listening across TikTok, Instagram, YouTube, X, Reddit and LinkedIn. Claude Code plugin + MCP."
+        },
+        {
+          "rank": 10,
+          "repo": "Aryia-Behroziuan/neurons",
+          "url": "https://github.com/Aryia-Behroziuan/neurons",
+          "stars": 102,
+          "license": null,
+          "pushed_at": "2023-11-15T09:30:37Z",
+          "description": "An ANN is a model based on a collection of connected units or nodes called \"artificial neurons\", which loosely model the neurons in a biological brain. Each connection, like the synapses in a biological brain, can transmit information, a \"…"
+        },
+        {
+          "rank": 11,
+          "repo": "Aryia-Behroziuan/References",
+          "url": "https://github.com/Aryia-Behroziuan/References",
+          "stars": 79,
+          "license": null,
+          "pushed_at": "2022-09-02T16:06:15Z",
+          "description": " Poole, Mackworth & Goebel 1998, p. 1.  Russell & Norvig 2003, p. 55.  Definition of AI as the study of intelligent agents: Poole, Mackworth & Goebel (1998), which provides the version that is used in this article. These authors use the te…"
+        },
+        {
+          "rank": 12,
+          "repo": "AnkhCorp/Snoop",
+          "url": "https://github.com/AnkhCorp/Snoop",
+          "stars": 73,
+          "license": null,
+          "pushed_at": "2026-09-21T11:34:15Z",
+          "description": "OSINT Tool for research social media accounts by username"
+        },
+        {
+          "rank": 13,
+          "repo": "skainguyen1412/social-media-research-skill",
+          "url": "https://github.com/skainguyen1412/social-media-research-skill",
+          "stars": 68,
+          "license": "MIT",
+          "pushed_at": "2026-02-23T14:44:37Z",
+          "description": "An AI agent skill to analyze live public opinion and trends on Reddit and X using real discussions and quotes."
+        },
+        {
+          "rank": 14,
+          "repo": "xhoantran/scrapeio-agent",
+          "url": "https://github.com/xhoantran/scrapeio-agent",
+          "stars": 68,
+          "license": "MIT",
+          "pushed_at": "2026-11-07T22:37:40Z",
+          "description": "Agent skills for social media research: influencer discovery, creator vetting, competitor audits, transcripts, comments, trends, ad libraries. MCP server for TikTok, Instagram, YouTube, X and 29 more."
+        },
+        {
+          "rank": 15,
+          "repo": "Okes2024/Predicting-Depression-from-Social-Media-Activity",
+          "url": "https://github.com/Okes2024/Predicting-Depression-from-Social-Media-Activity",
+          "stars": 64,
+          "license": null,
+          "pushed_at": "2025-10-27T10:50:24Z",
+          "description": "This project uses synthetic social media data to model and predict depression risk through machine learning. It combines behavioral patterns and text-based features, trains classification models, and evaluates performance with metrics and…"
+        },
+        {
+          "rank": 16,
+          "repo": "xuefeng7/FACE-LIBRARY",
+          "url": "https://github.com/xuefeng7/FACE-LIBRARY",
+          "stars": 58,
+          "license": null,
+          "pushed_at": "2017-05-02T17:22:49Z",
+          "description": "We have analyzed nearly 700,000 faces obtained from social media posts, this repository contains face attributes(age, gender, race, and etc.) and facial landmarks for each face. We hope this face library could be helpful for any research i…"
+        },
+        {
+          "rank": 17,
+          "repo": "HunterSUNSUN/social-media-research-ops",
+          "url": "https://github.com/HunterSUNSUN/social-media-research-ops",
+          "stars": 55,
+          "license": "MIT",
+          "pushed_at": "2026-07-18T14:42:29Z",
+          "description": "Codex Skill for evidence-based social media competitor research, platform strategy, and Obsidian-ready notes."
+        },
+        {
+          "rank": 18,
+          "repo": "midas-research/STATENet_Time_Aware_Suicide_Assessment",
+          "url": "https://github.com/midas-research/STATENet_Time_Aware_Suicide_Assessment",
+          "stars": 52,
+          "license": null,
+          "pushed_at": "2020-11-16T20:14:54Z",
+          "description": "Code release for \"A Time-Aware Transformer Based Model for Suicide Ideation Detection on Social Media\", EMNLP 2020."
+        },
+        {
+          "rank": 19,
+          "repo": "BuuDevOff/buit",
+          "url": "https://github.com/BuuDevOff/buit",
+          "stars": 52,
+          "license": "MIT",
+          "pushed_at": "2025-10-08T10:40:55Z",
+          "description": "Fast OSINT toolkit written in Rust for security researchers. 25+ modules for reconnaissance, subdomain enumeration, social media research & more."
+        },
+        {
+          "rank": 20,
+          "repo": "JMSCHKU/Social",
+          "url": "https://github.com/JMSCHKU/Social",
+          "stars": 47,
+          "license": null,
+          "pushed_at": "2013-01-29T07:31:23Z",
+          "description": "Online social media research and computational journalism project by the Journalism and Media Studies Centre at the University of Hong Kong. Led by Dr. King-wa Fu (Principal Investigator). Developer until August 2012: Cedric Sam"
+        }
+      ]
+    },
+    {
+      "query": "creator research in:name,description archived:false fork:false",
+      "total_count": 2058,
+      "sort": "stars desc",
+      "filters": "repository search in name,description; archived:false; fork:false; public repositories visible to GitHub Search",
+      "results": [
+        {
+          "rank": 1,
+          "repo": "SpaceZephyr/creator-buddy",
+          "url": "https://github.com/SpaceZephyr/creator-buddy",
+          "stars": 2109,
+          "license": null,
+          "pushed_at": "2026-08-26T08:49:06Z",
+          "description": "Creator Buddy: orchestrated Agent Skills for cross-platform content search, creator analysis, and viral trend research"
+        },
+        {
+          "rank": 2,
+          "repo": "trevin-creator/autoresearch-mlx",
+          "url": "https://github.com/trevin-creator/autoresearch-mlx",
+          "stars": 1913,
+          "license": "MIT",
+          "pushed_at": "2026-07-02T13:49:49Z",
+          "description": "Apple Silicon (MLX) port of Karpathy's autoresearch — autonomous AI research loops on Mac, no PyTorch required."
+        },
+        {
+          "rank": 3,
+          "repo": "edbeeching/godot_rl_agents",
+          "url": "https://github.com/edbeeching/godot_rl_agents",
+          "stars": 1654,
+          "license": "MIT",
+          "pushed_at": "2026-07-10T20:19:17Z",
+          "description": "An Open Source package that allows video game creators, AI researchers and hobbyists the opportunity to learn complex behaviors for their Non Player Characters or agents"
+        },
+        {
+          "rank": 4,
+          "repo": "CelaDaniel/free-ai-resources-x",
+          "url": "https://github.com/CelaDaniel/free-ai-resources-x",
+          "stars": 1056,
+          "license": "MIT",
+          "pushed_at": "2026-05-21T19:29:45Z",
+          "description": "🌟 A curated collection of free, high quality AI tools 🤖, APIs 🔗, datasets 📊, and learning resources 📚 covering machine learning 🧠, deep learning 🧩, generative AI 🎨, NLP 💬, and data science 📈. Designed to help developers 👩‍💻, researchers 🔬,…"
+        },
+        {
+          "rank": 5,
+          "repo": "Sfedfcv/redesigned-pancake",
+          "url": "https://github.com/Sfedfcv/redesigned-pancake",
+          "stars": 288,
+          "license": null,
+          "pushed_at": "2021-05-16T05:22:26Z",
+          "description": "Skip to content github / docs Code Issues 80 Pull requests 35 Discussions Actions Projects 2 Security Insights Merge branch 'main' into 1862-Add-Travis-CI-migration-table  1862-Add-Travis-CI-migration-table (#1869, Iixixi/ZachryTylerWood#1…"
+        },
+        {
+          "rank": 6,
+          "repo": "ManojKumarPatnaik/Major-project-list",
+          "url": "https://github.com/ManojKumarPatnaik/Major-project-list",
+          "stars": 269,
+          "license": "MIT",
+          "pushed_at": "2025-07-29T10:22:11Z",
+          "description": "A list of practical projects that anyone can solve in any programming language (See solutions). These projects are divided into multiple categories, and each category has its own folder.  To get started, simply fork this repo.  CONTRIBUTIN…"
+        },
+        {
+          "rank": 7,
+          "repo": "artemnovitckii/creator-lab",
+          "url": "https://github.com/artemnovitckii/creator-lab",
+          "stars": 184,
+          "license": "MIT",
+          "pushed_at": "2026-09-24T05:51:10Z",
+          "description": "Research Instagram Reel scripts with Apify, Jev, and Fireworks or Groq. Bring your own keys, compare hooks, and record the patterns."
+        },
+        {
+          "rank": 8,
+          "repo": "DigiAi74/tiktok-accounts-creator",
+          "url": "https://github.com/DigiAi74/tiktok-accounts-creator",
+          "stars": 164,
+          "license": "MIT",
+          "pushed_at": "2026-12-12T12:09:50Z",
+          "description": "TikTok Accounts Creator: A Research-Based Guide to Account Setup and Use"
+        },
+        {
+          "rank": 9,
+          "repo": "arnoldhao/dreamcreator",
+          "url": "https://github.com/arnoldhao/dreamcreator",
+          "stars": 161,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-04-21T06:07:28Z",
+          "description": "✨一款面向内容创作者的人工智能助手，整合视频下载、字幕处理、资料检索与桌面执行能力 · An AI assistant for content creators with video download, subtitle   workflows, research, and desktop execution"
+        },
+        {
+          "rank": 10,
+          "repo": "AgriciDaniel/linkedin-content-creator",
+          "url": "https://github.com/AgriciDaniel/linkedin-content-creator",
+          "stars": 110,
+          "license": "MIT",
+          "pushed_at": "2026-04-10T17:13:05Z",
+          "description": "AI-powered LinkedIn content generator with text, image & carousel posts. Features smart AI research, content calendar, batch generation, and direct LinkedIn posting via OAuth. Built with React, TypeScript & Gemini AI."
+        },
+        {
+          "rank": 11,
+          "repo": "bhottu/cultiv-tiktok-ai-affiliate-platform",
+          "url": "https://github.com/bhottu/cultiv-tiktok-ai-affiliate-platform",
+          "stars": 101,
+          "license": "MIT",
+          "pushed_at": "2026-11-25T09:44:07Z",
+          "description": "Cultiv TikTok AI Affiliate Platform (Cultiv Auto) is an AI-powered SaaS platform for TikTok Shop affiliate product research, product opportunity analysis, AI marketing content generation, vertical 9:16 video production, and creator-authori…"
+        },
+        {
+          "rank": 12,
+          "repo": "trevin-creator/Tiny-Lab",
+          "url": "https://github.com/trevin-creator/Tiny-Lab",
+          "stars": 94,
+          "license": null,
+          "pushed_at": "2026-03-10T20:57:22Z",
+          "description": "Tiny Lab is a small Apple Silicon ML research tool with a real control plane, one shipped MLX training path, and checkpoint evaluation built in."
+        },
+        {
+          "rank": 13,
+          "repo": "xhoantran/scrapeio-agent",
+          "url": "https://github.com/xhoantran/scrapeio-agent",
+          "stars": 68,
+          "license": "MIT",
+          "pushed_at": "2026-11-07T22:37:40Z",
+          "description": "Agent skills for social media research: influencer discovery, creator vetting, competitor audits, transcripts, comments, trends, ad libraries. MCP server for TikTok, Instagram, YouTube, X and 29 more."
+        },
+        {
+          "rank": 14,
+          "repo": "kuluruvineeth/openstudio-beta",
+          "url": "https://github.com/kuluruvineeth/openstudio-beta",
+          "stars": 50,
+          "license": null,
+          "pushed_at": "2025-05-30T12:12:41Z",
+          "description": "Open Studio is an open-source AI ecosystem powering research and automation with specialized agents like ChatHub for AI conversations and OpenStudio Tube for YouTube creators. More niche AI tools on the way—powerful, open, and built for im…"
+        },
+        {
+          "rank": 15,
+          "repo": "caiweihan/jev-account-filter",
+          "url": "https://github.com/caiweihan/jev-account-filter",
+          "stars": 45,
+          "license": "MIT",
+          "pushed_at": "2026-10-19T09:44:24Z",
+          "description": "Account screening, channel screening and classification with Jev for dataset curation and research. Find sign language, news, piano/instrument performance and makeup tutorial creators from titles and thumbnails. 视频平台工具：批量筛选账号与频道，寻找手语账号、新闻频…"
+        },
+        {
+          "rank": 16,
+          "repo": "xxyshawn-creator/yuge-overseas-sales-research",
+          "url": "https://github.com/xxyshawn-creator/yuge-overseas-sales-research",
+          "stars": 44,
+          "license": "MIT",
+          "pushed_at": "2026-05-12T16:19:19Z",
+          "description": "雨哥出品 · 海外销售公司调研 Claude Skill — 30 分钟产出五看六定标准报告 · 适用于客户拜访 / 代理商尽调 / 竞品分析 / 新市场进入 / 求职面试"
+        },
+        {
+          "rank": 17,
+          "repo": "rahulanand1103/youtube-script-writer",
+          "url": "https://github.com/rahulanand1103/youtube-script-writer",
+          "stars": 43,
+          "license": "MIT",
+          "pushed_at": "2025-03-08T18:04:00Z",
+          "description": "YouTube Script Writer is an open-source AI agent that generates tailored video scripts based on title, language, tone, and length. It streamlines research and writing, allowing creators to focus on delivering their content."
+        },
+        {
+          "rank": 18,
+          "repo": "RimEgretPeace/google-gemini-ultra",
+          "url": "https://github.com/RimEgretPeace/google-gemini-ultra",
+          "stars": 40,
+          "license": null,
+          "pushed_at": "2026-12-12T11:40:41Z",
+          "description": "Google Gemini Ultra is an artificial intelligence assistant and multimodal productivity platform designed for advanced reasoning, coding, and processing complex text, image, and video inputs. Developers, researchers, and creators use this…"
+        },
+        {
+          "rank": 19,
+          "repo": "Readplace/readplace.com",
+          "url": "https://github.com/Readplace/readplace.com",
+          "stars": 30,
+          "license": null,
+          "pushed_at": "2026-12-12T17:08:09Z",
+          "description": "Save articles, AI research sources, and newsletter email links. Read them when you're ready. No third-party tracking. Built by the creator of js-cookie from a 10-year personal reading system."
+        },
+        {
+          "rank": 20,
+          "repo": "minicoursegenerator/skills-for-course-creators",
+          "url": "https://github.com/minicoursegenerator/skills-for-course-creators",
+          "stars": 28,
+          "license": "MIT",
+          "pushed_at": "2026-12-09T12:59:57Z",
+          "description": "Curated Agent Skills directory for course creators, educators, instructional designers, and L&D teams, featuring practical skills for course assets, research, role-play practice, training analysis, visuals, and delivery workflows."
+        }
+      ]
+    },
+    {
+      "query": "social media in:name,description archived:false fork:false",
+      "total_count": 262944,
+      "sort": "stars desc",
+      "filters": "repository search in name,description; archived:false; fork:false; public repositories visible to GitHub Search",
+      "results": [
+        {
+          "rank": 1,
+          "repo": "sherlock-project/sherlock",
+          "url": "https://github.com/sherlock-project/sherlock",
+          "stars": 122556,
+          "license": "MIT",
+          "pushed_at": "2026-12-12T05:14:55Z",
+          "description": "Hunt down social media accounts by username across social networks"
+        },
+        {
+          "rank": 2,
+          "repo": "gitroomhq/postiz-app",
+          "url": "https://github.com/gitroomhq/postiz-app",
+          "stars": 43641,
+          "license": "AGPL-3.0",
+          "pushed_at": "2026-12-11T15:19:16Z",
+          "description": "📨 The ultimate agentic social media scheduling tool 🤖"
+        },
+        {
+          "rank": 3,
+          "repo": "StevenBlack/hosts",
+          "url": "https://github.com/StevenBlack/hosts",
+          "stars": 31591,
+          "license": "MIT",
+          "pushed_at": "2026-12-09T02:37:04Z",
+          "description": "🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories."
+        },
+        {
+          "rank": 4,
+          "repo": "slymnoyann/hey.xyz",
+          "url": "https://github.com/slymnoyann/hey.xyz",
+          "stars": 29320,
+          "license": "GPL-3.0",
+          "pushed_at": "2026-09-06T19:08:14Z",
+          "description": "Hey is a decentralized and permissionless social media app built with Lens Protocol 🌿"
+        },
+        {
+          "rank": 5,
+          "repo": "enescingoz/awesome-n8n-templates",
+          "url": "https://github.com/enescingoz/awesome-n8n-templates",
+          "stars": 26793,
+          "license": null,
+          "pushed_at": "2026-09-12T13:00:32Z",
+          "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing.…"
+        },
+        {
+          "rank": 6,
+          "repo": "qeeqbox/social-analyzer",
+          "url": "https://github.com/qeeqbox/social-analyzer",
+          "stars": 24701,
+          "license": "AGPL-3.0",
+          "pushed_at": "2026-11-08T03:26:43Z",
+          "description": "API, CLI, and Web App for analyzing and finding a person's profile in 1000 social media \\ websites"
+        },
+        {
+          "rank": 7,
+          "repo": "apify/apify-mcp-server",
+          "url": "https://github.com/apify/apify-mcp-server",
+          "stars": 20497,
+          "license": "MIT",
+          "pushed_at": "2026-12-12T20:16:56Z",
+          "description": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store."
+        },
+        {
+          "rank": 8,
+          "repo": "krillinai/OpenCreator",
+          "url": "https://github.com/krillinai/OpenCreator",
+          "stars": 15059,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-11T03:21:55Z",
+          "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For…"
+        },
+        {
+          "rank": 9,
+          "repo": "ScrapeCreators/social-media-research-skills",
+          "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+          "stars": 9372,
+          "license": "MIT",
+          "pushed_at": "2026-12-11T22:12:35Z",
+          "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor,…"
+        },
+        {
+          "rank": 10,
+          "repo": "OpenSelena/libreget",
+          "url": "https://github.com/OpenSelena/libreget",
+          "stars": 7889,
+          "license": "GPL-3.0",
+          "pushed_at": "2026-12-12T14:49:12Z",
+          "description": "Open-source download manager & offline media toolbox for YouTube, music, social media, learning platforms & 1,800+ sites. Built with Tauri 2.0, Rust & Svelte."
+        },
+        {
+          "rank": 11,
+          "repo": "ZJU-REAL/Easel",
+          "url": "https://github.com/ZJU-REAL/Easel",
+          "stars": 5370,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-12-07T04:15:05Z",
+          "description": "An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Douyin, Zhihu, Bilibili, and more.🎨一个开源的 AI 社交媒体智能体——发现热点趋势、创作内容、一键发布至各大平台，并学习分析哪些内容真正有效，覆盖小红书、抖音、知乎、哔…"
+        },
+        {
+          "rank": 12,
+          "repo": "arxhr007/Aliens_eye",
+          "url": "https://github.com/arxhr007/Aliens_eye",
+          "stars": 5174,
+          "license": "MIT",
+          "pushed_at": "2026-11-26T21:04:17Z",
+          "description": "AI powered OSINT engine to discover and map  7,700+ social media identities across the web"
+        },
+        {
+          "rank": 13,
+          "repo": "adrianhajdin/project_mern_memories",
+          "url": "https://github.com/adrianhajdin/project_mern_memories",
+          "stars": 5122,
+          "license": null,
+          "pushed_at": "2024-10-29T08:38:26Z",
+          "description": "This is a code repository for the corresponding video tutorial. Using React, Node.js, Express & MongoDB you'll learn how to build a Full Stack MERN Application - from start to finish. The App is called \"Memories\" and it is a simple social…"
+        },
+        {
+          "rank": 14,
+          "repo": "cjhutto/vaderSentiment",
+          "url": "https://github.com/cjhutto/vaderSentiment",
+          "stars": 5108,
+          "license": "MIT",
+          "pushed_at": "2026-03-02T15:09:02Z",
+          "description": "VADER Sentiment Analysis. VADER (Valence Aware Dictionary and sEntiment Reasoner) is a lexicon and rule-based sentiment analysis tool that is specifically attuned to sentiments expressed in social media, and works well on texts from other…"
+        },
+        {
+          "rank": 15,
+          "repo": "charlie947/social-media-skills",
+          "url": "https://github.com/charlie947/social-media-skills",
+          "stars": 4929,
+          "license": "MIT",
+          "pushed_at": "2026-10-18T20:20:39Z",
+          "description": ""
+        },
+        {
+          "rank": 16,
+          "repo": "ericciarla/trendFinder",
+          "url": "https://github.com/ericciarla/trendFinder",
+          "stars": 4136,
+          "license": "MIT",
+          "pushed_at": "2025-02-17T00:10:52Z",
+          "description": "Stay on top of trending topics on social media and the web with AI"
+        },
+        {
+          "rank": 17,
+          "repo": "Greenwolf/social_mapper",
+          "url": "https://github.com/Greenwolf/social_mapper",
+          "stars": 4104,
+          "license": "GPL-3.0",
+          "pushed_at": "2022-02-25T18:08:41Z",
+          "description": "A Social Media Enumeration & Correlation Tool by Jacob Wilkin(Greenwolf)"
+        },
+        {
+          "rank": 18,
+          "repo": "MariaLetta/free-gophers-pack",
+          "url": "https://github.com/MariaLetta/free-gophers-pack",
+          "stars": 4019,
+          "license": "CC0-1.0",
+          "pushed_at": "2024-12-22T15:03:59Z",
+          "description": "✨ This pack of 100+ gopher pictures and elements will help you to build own design of almost anything related to Go Programming Language: presentations, posts in blogs or social media, courses, videos and many, many more."
+        },
+        {
+          "rank": 19,
+          "repo": "inovector/mixpost",
+          "url": "https://github.com/inovector/mixpost",
+          "stars": 4008,
+          "license": "MIT",
+          "pushed_at": "2026-03-16T10:06:38Z",
+          "description": "📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative)"
+        },
+        {
+          "rank": 20,
+          "repo": "leaperone/MultiPost-Extension",
+          "url": "https://github.com/leaperone/MultiPost-Extension",
+          "stars": 3987,
+          "license": "Apache-2.0",
+          "pushed_at": "2026-10-24T15:29:49Z",
+          "description": "A browser extension that helps users publish content to multiple social media platforms with one click."
+        }
+      ]
+    }
+  ],
+  "description_note": "Repository descriptions are excerpts, capped at 240 characters for legibility; ranking order, repository names, URLs, stars, license signal, and pushed_at date are kept for all 20 results in each query."
+}

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="自媒体与全球内容研究地图：从公开来源、GitHub 项目到研究方法和平台数据边界。">
+  <title>创作研究地图 · Content Fieldguide</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <aside class="sidebar" aria-label="主导航">
+    <a class="brand" href="#top" aria-label="创作研究地图首页">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-copy"><strong>创作研究地图</strong><small>CONTENT FIELDGUIDE</small></span>
+    </a>
+    <div class="side-label">研究空间</div>
+    <nav class="side-nav">
+      <a class="nav-link is-active" href="#overview"><span class="nav-icon">⌂</span><span>总览</span><span class="nav-key">01</span></a>
+      <a class="nav-link" href="#workflow"><span class="nav-icon">↗</span><span>研究流程</span><span class="nav-key">02</span></a>
+      <a class="nav-link" href="#projects"><span class="nav-icon">◫</span><span>项目目录</span><span class="nav-key">03</span></a>
+      <a class="nav-link" href="#world"><span class="nav-icon">◎</span><span>全球平台</span><span class="nav-key">04</span></a>
+      <a class="nav-link" href="#benchmark"><span class="nav-icon">⌕</span><span>GitHub 榜单</span><span class="nav-key">05</span></a>
+      <a class="nav-link" href="#method"><span class="nav-icon">▤</span><span>研究方法</span><span class="nav-key">06</span></a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="sync-mark"><span></span> 研究快照 · 2026.12</div>
+      <p>先看证据，再选工具。<br>把内容观察变成下一步行动。</p>
+      <a class="side-doc-link" href="docs/source-notes.md">来源与核验方法 <span>↗</span></a>
+    </div>
+  </aside>
+
+  <div class="page-shell" id="top">
+    <header class="topbar">
+      <div class="crumb"><span>研究工作台</span><b>/</b><strong id="crumb-name">总览</strong></div>
+      <div class="top-actions">
+        <span class="snapshot-pill"><span></span> 快照 2026.12.13</span>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="切换深浅色主题" title="切换深浅色主题"><span id="theme-icon">◐</span></button>
+        <a class="top-github" href="https://github.com/wulinjun007/agent-stack-50/tree/main/creator-research-atlas" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-anchor" id="overview" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> CREATOR RESEARCH · GLOBAL SOURCES</div>
+          <h1 id="hero-title">从内容信号，<br><em>走到自己的判断。</em></h1>
+          <p class="hero-lede">把趋势发现、竞品观察、工具选择和内容复盘接成一条有证据的研究路径。中文平台与全球平台，一处梳理。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">浏览项目地图 <span>↘</span></a>
+            <a class="button button-plain" href="#workflow">看研究流程 <span>↓</span></a>
+          </div>
+          <div class="hero-footnote"><span>⌁</span> 先从公开来源、自有账号数据与小样本开始</div>
+        </div>
+        <div class="hero-visual" aria-label="内容研究流程示意图">
+          <div class="visual-grid"></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="visual-center"><span class="center-symbol">✳</span><small>RESEARCH<br>LOOP</small></div>
+          <div class="node node-discover"><span class="node-icon">⌕</span><span><small>01 · DISCOVER</small><strong>发现信号</strong></span></div>
+          <div class="node node-analyze"><span class="node-icon">▤</span><span><small>02 · ANALYZE</small><strong>拆解样本</strong></span></div>
+          <div class="node node-review"><span class="node-icon">↗</span><span><small>03 · REVIEW</small><strong>验证假设</strong></span></div>
+          <div class="visual-caption"><span class="caption-line"></span><span>观察 · 提问 · 验证</span></div>
+        </div>
+        <div class="hero-bottom-note"><span class="scroll-cue">↓</span><span>向下探索研究地图</span><span class="hero-index">FIELDNOTE 001 / 006</span></div>
+      </section>
+
+      <section class="stats-row" aria-label="目录概览">
+        <div class="stat-item"><strong id="stat-projects">—</strong><span>项目参考</span><small>去重后的仓库目录</small></div>
+        <div class="stat-item"><strong>3 × 20</strong><span>GitHub 排名快照</span><small>检索词与筛选条件留档</small></div>
+        <div class="stat-item"><strong>6</strong><span>研究阶段</span><small>从发现到复盘</small></div>
+        <div class="stat-item stat-note"><span class="status-symbol">↗</span><span>热度 ≠ 质量</span><small>Stars 是发现线索，不是评分</small></div>
+      </section>
+
+      <section class="section workflow-section section-anchor" id="workflow" aria-labelledby="workflow-title">
+        <div class="section-heading">
+          <div><div class="section-eyebrow">A REPEATABLE LOOP</div><h2 id="workflow-title">让研究形成闭环。</h2><p>每一步都留下来源、判断和下一步动作。工具跟着问题走。</p></div>
+          <div class="section-index">01 <span>/</span> PROCESS</div>
+        </div>
+        <div class="workflow-track" role="list">
+          <article class="flow-step" role="listitem"><div class="flow-number">01</div><div class="flow-glyph">⌕</div><h3>发现</h3><p>榜单、搜索、订阅和平台原生入口，先写清想回答的问题。</p><span class="flow-output">问题 + 来源</span></article>
+          <article class="flow-step" role="listitem"><div class="flow-number">02</div><div class="flow-glyph">↘</div><h3>收集</h3><p>优先保存公开链接、作者自有数据和少量可复查样本。</p><span class="flow-output">可追溯样本</span></article>
+          <article class="flow-step" role="listitem"><div class="flow-number">03</div><div class="flow-glyph">▦</div><h3>整理</h3><p>补齐时间、平台、格式和观察口径，区分事实与推测。</p><span class="flow-output">结构化记录</span></article>
+          <article class="flow-step" role="listitem"><div class="flow-number">04</div><div class="flow-glyph">⌁</div><h3>分析</h3><p>比较多个样本，寻找重复模式、反例和可能的内容空缺。</p><span class="flow-output">待验证假设</span></article>
+          <article class="flow-step" role="listitem"><div class="flow-number">05</div><div class="flow-glyph">✎</div><h3>产出</h3><p>把判断变成选题、脚本、周报、内容计划或一个小实验。</p><span class="flow-output">可执行成品</span></article>
+          <article class="flow-step" role="listitem"><div class="flow-number">06</div><div class="flow-glyph">↻</div><h3>复盘</h3><p>观察自有内容反馈，更新判断，不用一个爆款代替规律。</p><span class="flow-output">下一轮问题</span></article>
+        </div>
+        <div class="loop-note"><span class="loop-icon">↻</span><p>把浏览量当线索，把用户反应当反馈，把持续出现的模式当假设。<strong>真正的结论，要经过下一轮内容验证。</strong></p></div>
+      </section>
+
+      <section class="section project-section section-anchor" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading project-heading">
+          <div><div class="section-eyebrow">OPEN SOURCE TOOL MAP</div><h2 id="projects-title">项目目录。</h2><p>沿研究流程找工具；看清开源仓库负责哪一段，以及还缺什么。</p></div>
+          <div class="section-index">02 <span>/</span> TOOLKIT</div>
+        </div>
+        <div class="project-toolbar">
+          <label class="search-box"><span aria-hidden="true">⌕</span><span class="visually-hidden">搜索项目</span><input id="project-search" type="search" placeholder="搜索项目、用途或平台…" autocomplete="off"><kbd>⌘ K</kbd></label>
+          <label class="status-select-wrap"><span class="visually-hidden">筛选仓库状态</span><select id="status-filter"><option value="all">全部状态</option><option value="active-at-snapshot">快照时未归档</option><option value="archived">已归档</option><option value="unverified">未能核实</option></select></label>
+        </div>
+        <div class="stage-filter" role="group" aria-label="按研究阶段筛选项目">
+          <button class="stage-chip is-selected" data-stage="all" type="button">全部 <span id="visible-total">—</span></button>
+          <button class="stage-chip" data-stage="Discover" type="button">发现</button>
+          <button class="stage-chip" data-stage="Collect" type="button">收集</button>
+          <button class="stage-chip" data-stage="Prepare" type="button">整理</button>
+          <button class="stage-chip" data-stage="Analyze" type="button">分析</button>
+          <button class="stage-chip" data-stage="Create" type="button">产出</button>
+          <button class="stage-chip" data-stage="Review" type="button">复盘</button>
+          <button class="stage-chip" data-stage="Automate" type="button">自动化</button>
+        </div>
+        <div class="project-results-head"><span id="project-result-count">读取项目目录…</span><span>快照日期 2026-12-13 · 排名不是推荐</span></div>
+        <div class="project-grid" id="project-grid" aria-live="polite"><div class="loading-card">正在读取项目目录…</div></div>
+        <div class="catalog-note"><span class="note-mark">i</span><p>“快照时未归档”不代表当前仍活跃；许可证、版本和服务成本请以原仓库/官方文档为准。我们没有在这里运行或安全审计这些第三方项目。</p><a href="docs/source-notes.md">查看来源说明 ↗</a></div>
+      </section>
+
+      <section class="world-section section-anchor" id="world" aria-labelledby="world-title">
+        <div class="section world-inner">
+          <div class="section-heading world-heading">
+            <div><div class="section-eyebrow">PLATFORM ACCESS / GLOBAL</div><h2 id="world-title">全球内容，<br>入口各不相同。</h2><p>同一种研究问题，在不同平台需要不同的数据授权与取样方式。</p></div>
+            <div class="section-index">03 <span>/</span> PLATFORMS</div>
+          </div>
+          <div class="world-layout">
+            <div class="world-orbit" aria-hidden="true">
+              <div class="world-ring ring-a"></div><div class="world-ring ring-b"></div>
+              <span class="world-core">W</span><span class="world-point point-us">US</span><span class="world-point point-eu">EU</span><span class="world-point point-cn">CN</span><span class="world-point point-global">+</span>
+              <div class="world-caption">不同入口<br>同一套证据方法</div>
+            </div>
+            <div class="platform-list">
+              <article class="platform-card"><div class="platform-region"><span class="region-mark region-blue">YT</span><small>GLOBAL · VIDEO</small></div><div class="platform-copy"><h3>YouTube</h3><p>Data API 可读取部分公开视频、频道、播放列表与评论信息，并受项目配额约束。创作者自己的后台分析数据需要区别于公开 API 数据。</p><div class="platform-tags"><span>官方 API</span><span>项目凭据</span><span>配额</span></div><div class="platform-extra"><a href="https://developers.google.com/youtube/analytics">创作者自有数据：Analytics API ↗</a></div></div><a class="round-link" href="https://developers.google.com/youtube/data" target="_blank" rel="noopener noreferrer" aria-label="打开 YouTube Data API 官方文档">↗</a></article>
+              <article class="platform-card"><div class="platform-region"><span class="region-mark region-pink">TT</span><small>GLOBAL · SHORT VIDEO</small></div><div class="platform-copy"><h3>TikTok</h3><p>Research Tools 面向符合条件的研究者，需提交申请并获批；官方 FAQ 说明一般商业创作者不能使用该研究通道。</p><div class="platform-tags"><span>研究专用</span><span>资格审核</span><span>非通用采集</span></div></div><a class="round-link" href="https://developers.tiktok.com/products/research-api" target="_blank" rel="noopener noreferrer" aria-label="打开 TikTok Research Tools 官方说明">↗</a></article>
+              <article class="platform-card"><div class="platform-region"><span class="region-mark region-indigo">M</span><small>GLOBAL · META</small></div><div class="platform-copy"><h3>Instagram / Facebook</h3><p>Meta Content Library 是受控访问的研究工具；自有专业账号的 Insights 属于授权 API 场景。先确认你是研究公开内容还是分析自己的账号。</p><div class="platform-tags"><span>研究申请</span><span>授权数据</span><span>场景分开</span></div></div><a class="round-link" href="https://developers.facebook.com/documentation/meta-content-library" target="_blank" rel="noopener noreferrer" aria-label="打开 Meta Content Library 官方说明">↗</a></article>
+              <article class="platform-card"><div class="platform-region"><span class="region-mark region-dark">X</span><small>GLOBAL · PUBLIC SIGNALS</small></div><div class="platform-copy"><h3>X</h3><p>API 字段、访问权限与使用成本会变化。批量或持续研究前先核对官方文档；小样本可以手动观察并保留原帖链接。</p><div class="platform-tags"><span>官方文档</span><span>配额 / 价格复核</span></div></div><a class="round-link" href="https://developer.x.com/en/docs" target="_blank" rel="noopener noreferrer" aria-label="打开 X Developer 文档">↗</a></article>
+              <article class="platform-card"><div class="platform-region"><span class="region-mark region-indigo">R+L</span><small>GLOBAL · COMMUNITIES</small></div><div class="platform-copy"><h3>Reddit / LinkedIn</h3><p>各自有 API 文档和不同的申请/权限路径；不要把“能登录网页”当作自动化采集授权。涉及商用或持续访问时，先查看开发者条款和当前可用范围。</p><div class="platform-tags"><span>开发者入口</span><span>条款先行</span><span>逐个平台核验</span></div><div class="platform-extra"><a href="https://www.reddit.com/dev/api/" target="_blank" rel="noopener noreferrer">Reddit API ↗</a><a href="https://developer.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn Developer ↗</a></div></div><a class="round-link" href="https://support.reddithelp.com/hc/en-us/articles/16160319875092-Reddit-Data-API-Wiki" target="_blank" rel="noopener noreferrer" aria-label="查看 Reddit Data API 官方说明">↗</a></article>
+              <article class="platform-card"><div class="platform-region"><span class="region-mark region-red">中</span><small>CHINA · CREATOR ECOSYSTEM</small></div><div class="platform-copy"><h3>小红书 / 抖音 / B站 / 微信 / 知乎</h3><p>先用平台公开页面、官方榜单和创作者本人授权数据建立小样本。第三方项目能否持续访问、能取哪些字段，需逐个核实；不要把仓库 README 当成平台许可。</p><div class="platform-tags"><span>公开来源优先</span><span>自有数据</span><span>逐项核查</span></div><div class="platform-extra"><a href="https://openaccount.xiaohongshu.com/docs/quick-start" target="_blank" rel="noopener noreferrer">小红书开放平台 ↗</a><a href="https://developer.open-douyin.com/docs/resource/zh-CN/dop/ability/common-solution" target="_blank" rel="noopener noreferrer">抖音开放平台 ↗</a><a href="https://open-live.bilibili.com/" target="_blank" rel="noopener noreferrer">B站直播开放平台 ↗</a></div></div><a class="round-link" href="https://github.com/sansan0/TrendRadar" target="_blank" rel="noopener noreferrer" aria-label="查看 TrendRadar 原始仓库">↗</a></article>
+            </div>
+          </div>
+          <div class="world-footer"><span>研究原则</span><p>先问“这个数据入口是谁授权的、覆盖什么、有什么限制”，再决定要不要自动化。</p><a href="#method">查看取样方法 ↘</a></div>
+        </div>
+      </section>
+
+      <section class="section benchmark-section section-anchor" id="benchmark" aria-labelledby="benchmark-title">
+        <div class="section-heading">
+          <div><div class="section-eyebrow">REPRODUCIBLE DISCOVERY</div><h2 id="benchmark-title">GitHub 榜单，保留检索上下文。</h2><p>这是按 Star 排序的检索结果，用来发现候选项目；相关度与质量另行判断。</p></div>
+          <div class="section-index">04 <span>/</span> BENCHMARK</div>
+        </div>
+        <div class="benchmark-intro"><div><span class="rank-pill">TOP 20</span><h3>社媒研究关键词</h3><p>检索式：<code>social media research in:name,description archived:false fork:false</code></p><small>排名方法：Stars 降序 · 仓库搜索 · 2026-12-13 Asia/Shanghai</small></div><a id="primary-search-link" class="button button-plain" href="https://github.com/search?q=social+media+research+in%3Aname%2Cdescription+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc" target="_blank" rel="noopener noreferrer">打开 GitHub 实时搜索 ↗</a></div>
+        <div class="rank-list" id="primary-rank-list" aria-live="polite"><div class="loading-card">正在载入榜单快照…</div></div>
+        <details class="other-searches"><summary>另外两组对照检索 <span>＋</span></summary><div id="other-rank-lists" class="other-rank-lists"></div></details>
+        <div class="ranking-disclaimer"><span>!</span><p>Star 数会变化，也可以被营销影响。榜单中会有无关项目；归档状态只反映抓取时的 GitHub 仓库元数据。项目描述来自 GitHub API，未经过独立质量验证。</p></div>
+      </section>
+
+      <section class="section method-section section-anchor" id="method" aria-labelledby="method-title">
+        <div class="section-heading">
+          <div><div class="section-eyebrow">FROM OBSERVATION TO EXPERIMENT</div><h2 id="method-title">把“爆款”拆成可验证的问题。</h2><p>不要只收藏标题。保留上下文，比较同一人群的多条内容，再用自己的作品验证。</p></div>
+          <div class="section-index">05 <span>/</span> FIELD METHOD</div>
+        </div>
+        <div class="method-layout">
+          <div class="method-steps">
+            <article><span>01</span><div><h3>写下一个具体问题</h3><p>例如：哪些内容形式能让目标读者保存？不要一开始就问“怎么做爆款”。</p></div></article>
+            <article><span>02</span><div><h3>定义同一组样本</h3><p>选择 5–10 个可比账号、一个明确时间段和公开内容链接。数字记录采样日期。</p></div></article>
+            <article><span>03</span><div><h3>按统一字段拆解</h3><p>记录人群、主题、开头、结构、证据、互动问题、格式与可能的行动号召。</p></div></article>
+            <article><span>04</span><div><h3>寻找模式与反例</h3><p>至少比较多条内容，写出“看到的事实”和“我的解释”，避免用单条爆款推论。</p></div></article>
+            <article><span>05</span><div><h3>做一个自己的小实验</h3><p>发布一条改编自结构而非原文的内容，观察与你目标相符的反馈，再决定要不要继续。</p></div></article>
+          </div>
+          <aside class="field-card">
+            <div class="field-card-top"><span>FIELD NOTE</span><span>01 / SAMPLE</span></div>
+            <h3>一条记录，至少留下这些。</h3>
+            <ul><li><span>原始链接</span><i></i><b>可复查</b></li><li><span>平台 / 日期</span><i></i><b>有上下文</b></li><li><span>观察事实</span><i></i><b>不掺解释</b></li><li><span>结构假设</span><i></i><b>可被反驳</b></li><li><span>自己的验证</span><i></i><b>产生反馈</b></li></ul>
+            <div class="field-card-foot">记录所需的最少数据；避免采集无关个人信息。</div>
+          </aside>
+        </div>
+        <div class="business-loop"><div><div class="section-eyebrow">YOUR CONTENT LOOP</div><h3>洞察最后要回到自己的内容。</h3></div><div class="loop-chain"><span>用户问题</span><b>→</b><span>研究样本</span><b>→</b><span>内容假设</span><b>→</b><span>发布验证</span><b>→</b><span>下一轮迭代</span></div><p>既有资料提出的商业方向是研究假设，不是当前需求或收入证据。实际机会需要通过创作者访谈、真实交付与支付反馈来验证。</p></div>
+      </section>
+
+      <section class="section sources-section" id="sources" aria-labelledby="sources-title">
+        <div class="sources-panel">
+          <div class="sources-copy"><div class="section-eyebrow">SOURCE TRAIL</div><h2 id="sources-title">来源先行，结论留边界。</h2><p>调研台的结构沿用既有内容研究资料；项目与平台信息重新链接原始仓库、官方开发者文档和设计指南。</p><a href="docs/source-notes.md" class="button button-light">打开来源与事实边界 ↗</a></div>
+          <div class="source-links">
+            <a href="https://developer.apple.com/design/human-interface-guidelines/typography" target="_blank" rel="noopener noreferrer"><span>DESIGN · APPLE HIG</span><strong>字体与可读性 ↗</strong></a>
+            <a href="https://developer.apple.com/design/human-interface-guidelines/color" target="_blank" rel="noopener noreferrer"><span>DESIGN · APPLE HIG</span><strong>色彩与语义 ↗</strong></a>
+            <a href="https://developers.google.com/youtube/data/getting-started" target="_blank" rel="noopener noreferrer"><span>PLATFORM · YOUTUBE</span><strong>API 与配额 ↗</strong></a>
+            <a href="https://developers.tiktok.com/docs/en/research-api-faq/" target="_blank" rel="noopener noreferrer"><span>PLATFORM · TIKTOK</span><strong>研究资格 FAQ ↗</strong></a>
+            <a href="https://developers.facebook.com/documentation/meta-content-library" target="_blank" rel="noopener noreferrer"><span>PLATFORM · META</span><strong>Content Library ↗</strong></a>
+            <a href="docs/benchmark-and-acceptance.md"><span>METHOD · AUDIT TRAIL</span><strong>检索方法与验收 ↗</strong></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><a class="footer-brand" href="#top">创作研究地图 <span>·</span> CONTENT FIELDGUIDE</a><p>公开来源 · 可追溯研究 · 独立判断</p><a href="https://github.com/wulinjun007/agent-stack-50/tree/main/creator-research-atlas" target="_blank" rel="noopener noreferrer">项目源码 ↗</a></footer>
+  </div>
+</body>
+</html>
