@@ -48,4 +48,4 @@ python3 -m http.server 8000
 
 ## 部署
 
-GitHub 当前暂时限制新仓库创建，因此本项目发布在现有的 `wulinjun007/agent-stack-50` Pages 站点下，目录为 `creator-research-atlas/`。向该仓库的 `main` 分支添加本目录后，GitHub Pages 会从根目录来源发布它。此工作台仍保留为独立源目录，根目录的 `.github/workflows/pages.yml` 是迁移到独立仓库时可用的 Actions 工作流。
+GitHub 当前暂时限制新仓库创建，因此本项目发布在现有的 `wulinjun007/agent-stack-50` Pages 站点下，目录为 `creator-research-atlas/`。向该仓库的 `main` 分支添加本目录后，GitHub Pages 会从根目录来源发布它。此工作台仍保留为独立源目录；本目录内的 `.github/workflows/pages.yml` 是迁移到独立仓库时可用的 Actions 工作流模板。
