@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="一个人，一支 AI 团队。探索五个方向的开源项目、全球一手实践，以及可核对、可恢复的 AI 委派方法。">
+  <title>Focus · 一个人，一支 AI 团队</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./data.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="主导航">
+      <a class="brand" href="#home" aria-label="Focus 首页"><span class="brand-symbol" aria-hidden="true"></span>Focus<span class="brand-sub">AI 团队指南</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="打开导航"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links"><a href="#projects">开源项目</a><a href="#compare">能力比较</a><a href="#world">全球实践</a><a href="#method">运行方法</a><a class="nav-cta" href="#start">找到起点</a></div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy wrap">
+        <p class="hero-intro">一个人，一支 AI 团队。</p>
+        <h1 id="hero-title">把注意力，<br>留给真正重要的事。</h1>
+        <p class="hero-description">让 AI 组织工作、推进任务、交付结果。<br class="desktop-break">你定方向，做关键决定，核对真实进展。</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">探索开源项目</a><a class="text-link" href="#method">了解运行方式</a></div>
+      </div>
+
+      <div class="hero-stage wrap">
+        <div class="stage-halo" aria-hidden="true"></div>
+        <div class="control-window">
+          <div class="window-toolbar"><span class="traffic-lights" aria-hidden="true"><i></i><i></i><i></i></span><span>你的注意力，值得被保护。</span><span class="demo-label">交互示意</span></div>
+          <div class="window-body">
+            <aside class="window-sidebar" aria-label="示意界面说明"><span class="tiny-brand"><span class="brand-symbol" aria-hidden="true"></span>我的 AI 团队</span><div class="sidebar-item active"><span aria-hidden="true">◉</span>工作总览</div><div class="sidebar-item"><span aria-hidden="true">▦</span>目标与任务</div><div class="sidebar-item"><span aria-hidden="true">◇</span>能力库</div><div class="sidebar-note"><div class="avatar-stack" aria-hidden="true"><b>研</b><b>设</b><b>码</b></div><span>按需分工<br>结果集中回报</span></div></aside>
+            <div class="window-content">
+              <div class="window-title"><div><p>当前目标</p><h2>完成一次有依据的项目研究。</h2></div><span class="goal-icon" aria-hidden="true">◎</span></div>
+              <div class="demo-tabs" role="tablist" aria-label="任务管理示意"><button role="tab" aria-selected="true" aria-controls="demo-panel" id="demo-tab-decisions" data-demo="decisions">待你决定 <span>1</span></button><button role="tab" aria-selected="false" aria-controls="demo-panel" id="demo-tab-deliveries" data-demo="deliveries" tabindex="-1">可验收交付 <span>2</span></button><button role="tab" aria-selected="false" aria-controls="demo-panel" id="demo-tab-exceptions" data-demo="exceptions" tabindex="-1">异常与延期 <span>1</span></button></div>
+              <div class="demo-panel" id="demo-panel" role="tabpanel" aria-labelledby="demo-tab-decisions" tabindex="0"></div>
+              <p class="demo-footnote">示例任务与状态，用于说明管理方式。点击上方分类查看；未连接真实 AI 或个人任务。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom wrap"><span>公开资料研究与选型指南</span><span>更新于 <time datetime="2026-12-13">2026.12.13</time></span><a href="#sources">查看研究口径</a></div>
+    </section>
+
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="section-kicker">选对擅长的事</p><h2 id="projects-title">五种专长。<br>找到你的团队起点。</h2></div><p>从现成的管理入口，到可定制的执行底座。<br>按工作需要选择，再用真实任务验证。</p></div>
+        <div class="filter-row" role="group" aria-label="筛选项目方向"><button class="filter active" data-project-filter="all" aria-pressed="true">全部项目</button><button class="filter" data-project-filter="product" aria-pressed="false">管理与执行</button><button class="filter" data-project-filter="factory" aria-pressed="false">工具与工作流</button><button class="filter" data-project-filter="framework" aria-pressed="false">定制底座</button></div>
+        <div class="project-grid" id="project-grid"></div>
+        <p class="section-note">精选顺序为需求匹配判断，Star 代表关注度。功能已核对公开资料与部分源码，实际效果仍需验证。</p>
+      </div>
+    </section>
+
+    <section class="section compare-section" id="compare" aria-labelledby="compare-title">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="section-kicker">把差异看清楚</p><h2 id="compare-title">适合你，<br>比功能更多更重要。</h2></div><p>选择最多三个项目，缩小比较范围。<br>每项能力都保留实现与接入的区别。</p></div>
+        <div class="compare-toolbar"><div id="compare-choices" class="compare-choices" role="group" aria-label="选择比较项目"></div><button class="quiet-button" id="compare-clear">显示全部</button></div>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="项目能力比较表，可横向滚动"><table class="comparison-table" id="comparison-table"></table></div>
+        <div class="legend"><span><i class="cap provided"></i>已有机制</span><span><i class="cap configure"></i>需要配置</span><span><i class="cap build"></i>需要开发</span></div>
+        <p class="section-note">“已有机制”指当前仓库或官方资料明确提供，不代表本网站已经运行验证。“恢复”需满足持久存储与相应运行条件；新助手创建不含仅临时派生子任务。</p>
+      </div>
+    </section>
+
+    <section class="section world-section" id="world" aria-labelledby="world-title">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="section-kicker">向全球实践学习</p><h2 id="world-title">把经验，<br>变成可检验的方法。</h2></div><p>工程复盘、研究与官方文档。<br>看清做法、适用条件和仍未解决的问题。</p></div>
+        <div class="world-toolbar"><span id="world-count"></span><label class="select-label">关注方向<select id="world-filter" aria-label="关注方向"><option value="all">全部实践</option><option value="delegation">组织与委派</option><option value="creation">生成与进化</option><option value="reliability">可靠性与评测</option></select></label></div>
+        <div class="world-grid" id="world-grid"></div>
+        <p class="section-note">这是全球公开资料的主题精选，覆盖多个机构与项目，并非全面市场调查。机构报告的内部成绩不直接外推为个人收益。</p>
+      </div>
+    </section>
+
+    <section class="section method-section" id="method" aria-labelledby="method-title">
+      <div class="wrap">
+        <div class="method-heading"><p class="section-kicker">一种更轻的管理方式</p><h2 id="method-title">你定方向。<br>让工作有序向前。</h2><p>管理目标、资源和验收。<br>把拆分、交接、常规修复交给系统。</p></div>
+        <div class="workflow" aria-label="从目标到交付的工作流程"><div class="flow-you"><span class="flow-icon" aria-hidden="true">◎</span><h3>你</h3><p>目标 · 优先级 · 关键取舍</p></div><div class="flow-connector" aria-hidden="true"></div><div class="flow-hub"><span class="flow-icon" aria-hidden="true">✳</span><h3>总控与任务账本</h3><p>拆分 · 分配 · 追踪 · 汇总</p></div><div class="flow-branches"><div><span>研究</span><p>资料与证据</p></div><div><span>设计</span><p>方案与表达</p></div><div><span>开发</span><p>工具与检查</p></div></div><div class="flow-outcome"><span class="flow-check" aria-hidden="true">✓</span><div><h3>验证产物，收回结果</h3><p>常规问题继续处理，关键例外集中上报。</p></div></div></div>
+        <div class="principle-grid"><article><span class="principle-icon" aria-hidden="true">◷</span><h3>把打扰也纳入预算。</h3><p>合并重复决定，按影响和期限排序。待处理事项过多时，减少低优先工作接入。</p></article><article><span class="principle-icon" aria-hidden="true">▤</span><h3>让进度对应产物。</h3><p>查看已验收里程碑、原始证据和实际输出。完成状态需要明确的验收条件。</p></article><article><span class="principle-icon" aria-hidden="true">⤴</span><h3>为中断留下继续的路。</h3><p>保存任务状态，配置恢复与去重。无法确认是否已提交的操作，先核对再重做。</p></article></div>
+      </div>
+    </section>
+
+    <section class="section factory-section" aria-labelledby="factory-title">
+      <div class="wrap factory-layout"><div class="factory-copy"><p class="section-kicker">让 AI 制作下一项能力</p><h2 id="factory-title">重复工作，<br>值得成为一个助手。</h2><p>把经常出现的任务，变成有输入、输出、工具边界和独立测试的专用助手。</p><p class="muted">这里生产的是配置、Skill、代码或工作流，使用已有模型；不是训练新的基础模型。</p><button class="text-link on-light" data-project-detail="paperclip">查看创建助手的项目机制</button></div><div class="factory-visual"><div class="factory-input"><span>重复任务</span><strong>核查研究中的关键结论</strong></div><div class="factory-steps"><span>规格</span><i aria-hidden="true"></i><span>生成</span><i aria-hidden="true"></i><span>独立验证</span></div><div class="assistant-object"><div class="assistant-icon" aria-hidden="true">✳</div><div><span>专用助手示意</span><h3>证据核验助手</h3><p>主张 · 来源 · 支持程度 · 缺口</p></div><div class="assistant-spec"><span>指定材料</span><span>受限工具</span><span>版本与回退</span></div></div><p class="factory-note">通过未参与开发的样例，再限量使用。<br>生成新助手只是候选，真实收益需要对比。</p></div></div>
+    </section>
+
+    <section class="section start-section" id="start" aria-labelledby="start-title">
+      <div class="wrap"><div class="section-heading"><div><p class="section-kicker">从一个真实任务开始</p><h2 id="start-title">你的第一步，<br>可以很具体。</h2></div><p>选择最想先委派的工作。<br>获得基于本次研究的起点建议。</p></div><div class="starter-layout"><div class="starter-choices" role="group" aria-label="选择首要工作"><button class="starter-choice active" data-start="paperclip" aria-pressed="true"><span>管理一支 AI 团队</span><small>分配任务，集中核对进度</small></button><button class="starter-choice" data-start="openclaw" aria-pressed="false"><span>处理日常数字事务</span><small>研究、整理、监控与回报</small></button><button class="starter-choice" data-start="openhands" aria-pressed="false"><span>制作软件和工具</span><small>原型、脚本、代码与检查</small></button><button class="starter-choice" data-start="chatdev" aria-pressed="false"><span>复用一套团队流程</span><small>将重复步骤保存下来</small></button><button class="starter-choice" data-start="langgraph" aria-pressed="false"><span>定制可恢复的系统</span><small>状态、分支、等待与续做</small></button></div><div class="starter-result" id="starter-result" aria-live="polite"></div></div></div>
+    </section>
+
+    <section class="section library-section" id="library" aria-labelledby="library-title">
+      <div class="wrap"><div class="section-heading"><div><p class="section-kicker">保留选择的依据</p><h2 id="library-title">继续探索开源候选。</h2></div><p>记录查询范围、排序和适用性。<br>人气是线索，任务表现需要另行验证。</p></div><details class="repo-library"><summary><span>GitHub 前 20 候选池</span><span class="summary-note">查看全部候选与检索口径</span><span class="disclosure-plus" aria-hidden="true">+</span></summary><div class="library-body"><div class="library-method" id="library-method"></div><label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg><input type="search" id="repo-search" placeholder="搜索仓库、描述或适用方向" aria-label="搜索开源候选"></label><p class="search-count" id="repo-count" aria-live="polite"></p><div class="repo-list" id="repo-list"></div></div></details></div>
+    </section>
+
+    <section class="section sources-section" id="sources" aria-labelledby="sources-title">
+      <div class="wrap sources-layout"><div><p class="section-kicker">研究透明</p><h2 id="sources-title">每个判断，<br>都有回看的入口。</h2><p>项目功能依据当前官方资料与部分源码。<br>建议、示意和已核实事实分别呈现。</p><a class="text-link" href="./research.json" download>下载公开研究数据</a></div><div class="source-notes"><details open><summary>我们核查了什么？</summary><p>重新检索相关领域前 20；核对五个精选项目的许可证、当前文档及关键机制；精选全球一手实践。项目详情和实践卡片可直达原文。</p></details><details><summary>哪些仍需要真实任务验证？</summary><p>账号及订阅可用性、部署、实际交付、权限完整性、失败恢复、数十实例容量和净省时。文档或源码存在不等于这些结果已经通过。</p></details><details><summary>“已有机制”代表已经接通吗？</summary><p>不代表。它表示当前仓库或官方资料明确提供相关机制。配置、模型、工具权限和目标端验收，仍由具体部署决定。</p></details><details><summary>内容与界面的使用边界</summary><p>这是独立的公开研究导航站。界面与图形为本网站原创，排版参考 Apple 的简洁风格，与 Apple 及所列项目无隶属关系。页面不接入个人任务，不含账号凭证。</p></details></div></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap"><div class="footer-top"><a class="brand" href="#home"><span class="brand-symbol" aria-hidden="true"></span>Focus</a><p>少一些协调。多一些专注。</p><a id="site-repo-link" href="https://github.com/wulinjun007/agent-stack-50/tree/main/focus-ai-atlas" target="_blank" rel="noopener noreferrer">网站源码</a></div><div class="footer-bottom"><span>公开研究快照 · 2026.12.13</span><span>开源不包含模型额度，效果需以真实任务核对。</span><a href="#sources">来源与边界</a></div></div></footer>
+
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span>项目详情</span><button class="dialog-close" aria-label="关闭项目详情">×</button></div><div id="dialog-content"></div></dialog>
+  <div class="toast" role="status" id="toast" hidden></div>
+  <noscript><div class="noscript-message">此网站需要 JavaScript 显示研究数据与交互。你也可以直接下载 <a href="./research.json">公开研究数据</a>。</div></noscript>
+</body>
+</html>
