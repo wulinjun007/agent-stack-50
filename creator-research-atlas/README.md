@@ -15,6 +15,13 @@ GitHub 源文件目录：<https://github.com/wulinjun007/agent-stack-50/tree/mai
 - 全球平台入口：链接平台官方 API 与研究工具说明，区分面向创作者的数据和受限研究工具。
 - Apple HIG 设计参考：以系统字体、克制色彩、清晰层级和响应式布局作为设计依据；本网站与 Apple 无关联，不使用 Apple 标志。
 
+## 深入研究与复查
+
+- [深入研究指南](deep-research.html)：从五条公开资料构建可追溯的选题卡，包含研究闭环、决策视角、示意图与官方视频。
+- [工作流候选与本机试跑](docs/automation-workbench-research.md)：7 个暂定候选与证据等级；本机模型基线未通过，完整协同和恢复未验证。
+- [设计系统 Top 50 快照](docs/design-benchmark-2026-12-13.md)及[五轮设计记录](docs/design-iterations.md)。
+- [性能分析与验证方案](docs/performance-review.md)：基于原站网络数据和代码阅读；未证明可提升 100 倍。
+
 ## 数据边界
 
 仓库星数、许可证标记和最近推送时间是 2026-12-13（Asia/Shanghai）附近的 GitHub API 快照。Stars 反映关注度，不代表质量、维护可靠性、安全性或适用性。仓库卡片未经过完整源码/依赖安全审计，也不代表已安装或跑通。许可字段为空时表示 GitHub API 未识别到 SPDX 许可证；请打开仓库确认。
